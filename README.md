@@ -6,6 +6,9 @@ This repository provides a comprehensive repair guide for the **SurePetcare Feed
 In my experience, this issue affected two separate units after approximately **4 years of use**, and both failures occurred **shortly after a battery replacement**. Before the feeders stopped functioning entirely, they exhibited loud and irregular noises from the gearbox—symptoms consistent with internal mechanical wear or gear damage.
 This guide includes **step-by-step repair instructions with photos**, outlining the full disassembly process and identifying the components that typically require replacement.
 
+Did this save you some money by not having to buy a new device? If so, feel free to show your appreciation and buy me a coffee!
+
+[![Static Badge][buymeacoffee-shield]][buymeacoffee]
 ## Prerequisites
 
 Before beginning the repair, you’ll need the following tools and materials:
@@ -99,3 +102,6 @@ After reassembly, power on the feeder and test it to ensure the motor operates c
 ---
 
 You're all done! If you encounter any issues, feel free to revisit the steps to double-check the assembly or gear replacement process.
+
+[buymeacoffee-shield]: https://img.shields.io/badge/Donate-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee
+[buymeacoffee]: https://www.buymeacoffee.com/FredrikM97
